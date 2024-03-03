@@ -4,7 +4,7 @@
 <summary> 수행계획서</summary>
 <div markdown="1">
 
-<a href="https://github.com/PJmin2/Self-Driving-Project/wiki/%EC%88%98%ED%96%89%EA%B3%84%ED%9A%8D%EC%84%9C" >Lecture 1 - Introduction to Autonomous Driving: Perception, Planning Control 정리</a>
+<a href="https://github.com/PJmin2/Self-Driving-Project/wiki/%EC%88%98%ED%96%89%EA%B3%84%ED%9A%8D%EC%84%9C-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4&%EA%B8%B0%EC%88%A0-%EB%B6%80%EB%B6%84-%EC%A0%95%EB%A6%AC" >수행계획서 소프트웨어기술부분 정리</a>
 
 </div>
 </details>
