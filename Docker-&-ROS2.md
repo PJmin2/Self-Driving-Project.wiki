@@ -34,3 +34,13 @@ https://ai-sinq.tistory.com/entry/ROS2%EC%99%80-DDS%EB%9E%80
 real time 가능
 
 https://m.blog.naver.com/PostView.naver?blogId=ycpiglet&logNo=222195131325&categoryNo=139&proxyReferer= 
+
+- action
+
+요청을 통해 결과값에 도달할 때까지 지속적인 피트백 토픽 전송
+
+- parameter
+
+초기 설정값을 명령어로 외부에서 설정 및 수정가능
+
+https://roboticsbackend.com/ros2-yaml-params/ (튜토리얼)
