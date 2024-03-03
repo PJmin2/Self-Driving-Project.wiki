@@ -2,7 +2,7 @@ https://www.youtube.com/watch?v=EU-QaO6xTv4&t=6s
 
 https://github.com/f1tenth/f1tenth_lab1_template/tree/24f7320ebf1b9a325a2039d4208204da4454d1ab 
 
-도커란
+# 도커란
 
 가상 환경(컨테이너)에서 작업 환경을 구성하여 실행 및 환경 복사가 가능한 툴
 또한 생성한 컨테이너를 네트워크를 통하여 다른 호스트와 공유가능
@@ -10,4 +10,21 @@ https://github.com/f1tenth/f1tenth_lab1_template/tree/24f7320ebf1b9a325a2039d420
 이를 통하여 작업 환경의 셋업 문제점을 알기 쉽고 파일 관리 및 공유가 쉬워진다.
 
 기존에는 호스트의 기존 환경에 따라서 파일의 경로문제 및 버전등을 관리하기 어려워 문제가 多
+
+lab 1 -> 도커 환경에서 ROS2 설치 및 F1TENHT Gym 실행을 실습
+
+# ROS2
+
+peer to peer (p2p)
+
+중앙서버를 거치지 않고 데이터를 분산하여 개인의 클라이언트 컴퓨터에서 처리(대역폭에 의존)
  
+multi-ligual
+
+C, C++, Python, MATLAB, JAVA
+
+ROS1 -> ROS2
+
+사용 언어 기준 버전 업데이트
+Python3 and C++ 11
+DDS(Data Distribution Service) 미들웨어 사용으로 인한 보안성 및 범용성 증가
