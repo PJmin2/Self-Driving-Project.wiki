@@ -43,4 +43,14 @@ https://m.blog.naver.com/PostView.naver?blogId=ycpiglet&logNo=222195131325&categ
 
 초기 설정값을 명령어로 외부에서 설정 및 수정가능
 
+비트독에서 속도를 수정할 때는 action 파일을 종료 후 nano로 들어가서 속도를 수정해야 했지만 파라미터를 사용함으로써 노드를 실행 중에도 속도 수정이 가능
+
 https://roboticsbackend.com/ros2-yaml-params/ (튜토리얼)
+
+- underlay and overlay
+
+underlay : setup.bash
+
+overlay : local_setup.bash
+
+https://intuitive-robotics.tistory.com/170 
