@@ -70,9 +70,3 @@ RRT(Rapidly-exploring Random Tree) Algorithm
 ## Model Predictive Control
 
 MPC
-
-# ROS2 & Docker
-
-
-
-
