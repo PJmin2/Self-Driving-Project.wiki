@@ -13,6 +13,12 @@ https://github.com/f1tenth/f1tenth_lab1_template/tree/24f7320ebf1b9a325a2039d420
 
 - lab 1 -> 도커 환경에서 ROS2 설치 및 F1TENHT Gym 실행을 실습
 
+https://docs.docker.com/desktop/install/windows-install/ 
+
+윈도우 환경에서도 ubuntu 이미지를 삽입하여 리눅스 환경 및 ROS2 구축가능(But 용량확보 필요)
+
+
+
 # ROS2
 
 - peer to peer (p2p)
